@@ -14,7 +14,8 @@
         "smtp-mail.outlook.com",
         "autodiscover-s.outlook.com",
         "outlook.com",
-        
+        "autodiscover.outlook.com",
+
         "imap.mail.yahoo.com",
         "smtp.mail.yahoo.com",
         "pop.mail.yahoo.com",
